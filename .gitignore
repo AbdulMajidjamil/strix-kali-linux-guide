@@ -1,0 +1,7 @@
+﻿.env
+.env.*
+*.log
+*.secret
+secrets/
+.DS_Store
+Thumbs.db
