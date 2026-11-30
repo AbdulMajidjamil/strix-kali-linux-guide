@@ -72,9 +72,7 @@ Actual installation screenshots will be added after testing.
 
 ## YouTube Tutorial
 
-Coming Soon:
-
-https://www.youtube.com/@abdulmajidjamil7952
+https://youtu.be/wNpstDmQP0Q
 
 ## Author
 
